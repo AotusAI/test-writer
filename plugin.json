@@ -1,0 +1,36 @@
+{
+  "name": "test-writer",
+  "version": "1.0.0",
+  "description": "Framework-aware deterministic test drafts without hidden installs.",
+  "author": {
+    "name": "Aotus"
+  },
+  "license": "MIT",
+  "commands": "commands",
+  "agents": "agents",
+  "skills": "skills",
+  "aotus": {
+    "apps": [
+      "ide",
+      "agent",
+      "cli"
+    ],
+    "minVersions": {
+      "ide": "1.3.10",
+      "agent": "1.1.8",
+      "cli": "1.1.10"
+    },
+    "capuchinPreferred": [
+      "commands/tests.md"
+    ],
+    "categories": [
+      "testing"
+    ],
+    "icon": "icon.svg"
+  },
+  "homepage": "https://github.com/AotusAI/test-writer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AotusAI/test-writer.git"
+  }
+}
