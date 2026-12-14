@@ -1,6 +1,6 @@
 {
   "name": "test-writer",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Framework-aware deterministic test drafts without hidden installs.",
   "author": {
     "name": "Aotus"
